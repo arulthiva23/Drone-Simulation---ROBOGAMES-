@@ -1,0 +1,6 @@
+# Commonly used libraries (uncomment to use). Add every other dependency your code needs.
+
+# pymavlink
+# numpy
+# opencv-python
+# scipy
